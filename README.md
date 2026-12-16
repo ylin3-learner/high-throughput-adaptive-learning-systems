@@ -3,18 +3,7 @@
 > **Live Harness Status**: `20/20` real core & sandbox test suites passing | cryptographic & static gates active (seal count UNKNOWN) | Mode: `self`
 <!-- HARNESS:AUTO-STATUS:END -->
 
-<!-- HARNESS:READ-RECEIPT:START -->
-### 🔍 Snapshot & Delta Read-Receipt (Base: `385` | Symbols: `565`)
-- [x] Inspected `.cartographer/HANDOFF.md` & `.cartographer/PROJECT_MAP.md` baseline topology
-- [x] Verified delta changes across `385` project files (Mode: `self`)
-- [x] Synchronized Mermaid architecture diagram & passed `mermaid-check.mjs`
-<!-- HARNESS:READ-RECEIPT:END -->
 # 📖 Vocabulary King Trainer 
-
-**🌐 Language / 語言：[English](./README.md) ・ [繁體中文](./README.zh-TW.md)**
-
-**[Algorithm core](./ALGORITHM.md)**
-
 An adaptive, offline-friendly vocabulary training platform built to help a small cohort of
 middle-school students prepare for a live English vocabulary competition ("英語單字王比賽").
 The system pairs a spaced-repetition engine (SM-2) with speech prompts, handwriting capture
