@@ -1,8 +1,3 @@
-<!-- x-doc-binding: 000a46fd1d305bf6 | section-hash: 000fcaa542be0983 | scale: large | cold-start-tokens: 25 -->
-<!-- HARNESS:AUTO-STATUS:START -->
-> **Live Harness Status**: `20/20` real core & sandbox test suites passing | cryptographic & static gates active (seal count UNKNOWN) | Mode: `self`
-<!-- HARNESS:AUTO-STATUS:END -->
-
 # 📖 Vocabulary King Trainer 
 An adaptive, offline-friendly vocabulary training platform built to help a small cohort of
 middle-school students prepare for a live English vocabulary competition ("英語單字王比賽").
